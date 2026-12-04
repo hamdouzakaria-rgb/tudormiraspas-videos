@@ -1,0 +1,23 @@
+# Journal des publications — Tu Dormiras Pas
+
+Facebook : page 111423264646859 (Reel via Windsor `create_reel`) · YouTube : chaîne UC2bCVr2iyiC_HuBsjbeyCLQ (vidIQ, public, catégorie 27) · jamais TikTok.
+Heures = heure du Maroc (Africa/Casablanca). Vidéos lues sur la branche `stock`, lien raw GitHub figé sur le SHA du commit.
+
+## Lot validé le 4/12/2026 (PUBLICATION.txt)
+
+| Vidéo | Dossier `stock` | Commit | Prévu | Statut | YouTube | Facebook |
+|---|---|---|---|---|---|---|
+| Garbo | garbo | 8364dfa | ven. 4/12 tout de suite | ✅ publié 4/12 9 h 52 | https://www.youtube.com/watch?v=5jOD8SeDIfs | 111423264646859_1186688493883351 |
+| Berlin | berlin | b788089 | ven. 4/12 12 h | 📅 tâche programmée | — | — |
+| Constantinople | constantinople | 605dcf3 | ven. 4/12 16 h | 📅 tâche programmée | — | — |
+| Tariq | tariq | e529a8b | sam. 5/12 8 h | 📅 tâche programmée | — | — |
+| Trois Rois | troisrois | 473b63c | sam. 5/12 11 h | 📅 tâche programmée | — | — |
+| Zone 51 | zone51 | 7ddfe3b | sam. 5/12 16 h | 📅 tâche programmée (sans miniature) | — | — |
+
+## Publications antérieures
+- 3/12 8 h — Anonymous contre la Russie — YouTube https://www.youtube.com/watch?v=IpcWNWVdiFg — Facebook 111423264646859_1185552853996915
+- 3/12 12 h — Everest — YouTube https://www.youtube.com/watch?v=sifMsLBhm1k — Facebook 111423264646859_1185727537312780
+- 3/12 18 h — SNLE — YouTube https://www.youtube.com/watch?v=qumFmq7qM5I — Facebook 111423264646859_1186041823948018
+
+## Journal
+- 4/12 9 h 52 — Garbo publié (Facebook Reel + YouTube Short public, miniature personnalisée).
