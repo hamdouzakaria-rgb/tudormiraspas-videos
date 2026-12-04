@@ -10,11 +10,12 @@ Jamais YouTube, jamais TikTok : Facebook seulement (page 111423264646859).
 - Jamais la même photo que la miniature ou la vidéo si une autre existe ; aucun visage réel reconnaissable (sauf photos fournies par l'utilisateur, ex. Hamza) ; jamais de visage d'enfant ; aucune image choquante ; aucun symbole nazi.
 - Les 5 histoires d'un même jour : 5 vidéos différentes, thèmes variés (cyber / crime / guerre / France / incroyable mais vrai).
 
-## Validation (l'utilisateur valide chaque photo)
-1. Tâche quotidienne à 20 h 40 : prépare les 5 photos-histoires du LENDEMAIN, les envoie (5 images + leurs légendes) et attend « OK » (ou corrections, ou « OK sauf n° X ») dans sa conversation.
-2. Après l'OK : images poussées sur la branche `stock` du dépôt public (dossier `photos/<AAAA-MM-JJ>/1.jpg … 5.jpg`), puis Windsor `execute_action` connector `facebook_organic`, action `create_photo_post`, account `111423264646859`, params `{image_url: <raw GitHub avec SHA>, caption: <légende>, scheduled_publish_time: "<AAAA-MM-JJ>T09:10:00Z"}` (puis 11:10, 14:10, 16:10, 19:10). Facebook accepte 10 min à 29 jours à l'avance : un créneau déjà passé (ou à moins de 15 min) passe au lendemain même heure.
-3. Noter dans `photos/UTILISEES.txt` (branche stock) : date | créneau | sujet | id photo/post renvoyé. Mettre à jour le planning (artifact « TuDormirasPas Calendar ») et claude/journal-publications.md.
-4. Copie sur le PC (quand il est allumé) : `C:\Users\hamdo\Desktop\DOCS TUDORMIRASPAS\5 - Photos generees\Photos-histoires\<AAAA-MM-JJ>\`.
+## Validation (règle du 4/12 14 h 33 : PAS DE RÉPONSE = OK)
+1. Tâche quotidienne à 20 h 40 : prépare les 5 photos-histoires du LENDEMAIN, pousse les images sur la branche `stock` du dépôt public (`photos/<AAAA-MM-JJ>/1.jpg … 5.jpg`), puis les PROGRAMME tout de suite sur Facebook : Windsor `execute_action` connector `facebook_organic`, action `create_photo_post`, account `111423264646859`, params `{image_url: <raw GitHub avec SHA>, caption: <légende>, scheduled_publish_time: "<AAAA-MM-JJ>T09:10:00Z"}` (puis 11:10, 14:10, 16:10, 19:10).
+2. Elle envoie ensuite à l'utilisateur les 5 images + légendes + créneaux : « Programmées. Sans réponse de ta part, elles partent aux heures prévues. Réponds pour corriger ou retirer une photo. »
+3. Si l'utilisateur répond avec une correction ou un refus : supprimer le post programmé concerné (`delete_post`, post_id = 111423264646859_<id photo>, ou `list_scheduled_posts` pour le retrouver) et, s'il s'agit d'une correction, reprogrammer la version corrigée au même créneau (au moins 10 min à l'avance ; sinon le lendemain même heure). Pas de réponse = rien à faire : les photos partent.
+4. Noter dans `photos/UTILISEES.txt` (branche stock) : date | créneau | sujet | id photo/post renvoyé (et « retirée » si l'utilisateur l'a refusée). Mettre à jour le planning (artifact « TuDormirasPas Calendar ») et claude/journal-publications.md.
+5. Copie sur le PC (quand il est allumé) : `C:\Users\hamdo\Desktop\DOCS TUDORMIRASPAS\5 - Photos generees\Photos-histoires\<AAAA-MM-JJ>\`.
 
 ## Ordre des sujets : d'abord les vidéos DÉJÀ publiées (de la plus ancienne à la plus récente)
 Prendre les 5 premières pas encore dans photos/UTILISEES.txt. Après la liste, continuer avec chaque nouvelle vidéo publiée (journal des publications).
