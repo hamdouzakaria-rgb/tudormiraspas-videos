@@ -8,7 +8,7 @@ Heures = heure du Maroc (Africa/Casablanca). Vidéos lues sur la branche `stock`
 | Vidéo | Dossier `stock` | Commit | Prévu | Statut | YouTube | Facebook |
 |---|---|---|---|---|---|---|
 | Garbo | garbo | 8364dfa | ven. 4/12 tout de suite | ✅ publié 4/12 9 h 52 | https://www.youtube.com/watch?v=5jOD8SeDIfs | 111423264646859_1186688493883351 |
-| Berlin | berlin | b788089 | ven. 4/12 12 h | 📅 tâche programmée | — | — |
+| Berlin | berlin | b788089 | ven. 4/12 12 h | ✅ publié 4/12 12 h 03 | https://www.youtube.com/watch?v=Pk0pCNesUxw | 111423264646859_1186789960539871 |
 | Constantinople | constantinople | 605dcf3 | ven. 4/12 16 h | 📅 tâche programmée | — | — |
 | Tariq | tariq | e529a8b | sam. 5/12 8 h | 📅 tâche programmée | — | — |
 | Trois Rois | troisrois | 473b63c | sam. 5/12 11 h | 📅 tâche programmée | — | — |
@@ -21,3 +21,4 @@ Heures = heure du Maroc (Africa/Casablanca). Vidéos lues sur la branche `stock`
 
 ## Journal
 - 4/12 9 h 52 — Garbo publié (Facebook Reel + YouTube Short public, miniature personnalisée).
+- 4/12 12 h 03 — Berlin publié (Facebook Reel au 2e essai après une erreur « Video Upload Is Missing », + YouTube Short public, miniature personnalisée). Quota vidIQ : 1 envoi YouTube restant aujourd'hui (remise à zéro 5/12 9 h, heure du Maroc).
