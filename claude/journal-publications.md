@@ -11,7 +11,7 @@ Heures = heure du Maroc (Africa/Casablanca). Vidéos lues sur la branche `stock`
 | Berlin | berlin | b788089 | ven. 4/12 12 h | ✅ publié 4/12 12 h 03 | https://www.youtube.com/watch?v=Pk0pCNesUxw | 111423264646859_1186789960539871 |
 | Constantinople | constantinople | 605dcf3 | ven. 4/12 16 h | ✅ publié 4/12 16 h 02 | https://www.youtube.com/watch?v=RJu_H7LXG7Q | 111423264646859_1187004713851729 |
 | Tariq | tariq | e529a8b | sam. 5/12 8 h | ✅ publié 5/12 8 h 02 | https://www.youtube.com/watch?v=oe84maIe9OI | 111423264646859_1187700447115489 |
-| Trois Rois | troisrois | 473b63c | sam. 5/12 11 h | 📅 tâche programmée | — | — |
+| Trois Rois | troisrois | 473b63c | sam. 5/12 11 h | ✅ publié 5/12 11 h 02 | https://www.youtube.com/watch?v=TRXKPX_WgtY | 111423264646859_1187850010433866 |
 | Zone 51 | zone51 | 7ddfe3b | sam. 5/12 16 h | 📅 tâche programmée (sans miniature) | — | — |
 
 ## Publications antérieures
@@ -24,3 +24,4 @@ Heures = heure du Maroc (Africa/Casablanca). Vidéos lues sur la branche `stock`
 - 4/12 12 h 03 — Berlin publié (Facebook Reel au 2e essai après une erreur « Video Upload Is Missing », + YouTube Short public, miniature personnalisée). Quota vidIQ : 1 envoi YouTube restant aujourd'hui (remise à zéro 5/12 9 h, heure du Maroc).
 - 4/12 16 h 02 — Constantinople publié (Facebook Reel + YouTube Short public, miniature personnalisée). Quota vidIQ : 0 envoi YouTube restant aujourd'hui (remise à zéro 5/12 9 h, heure du Maroc).
 - 5/12 8 h 02 — Tariq publié (Facebook Reel + YouTube Short public, miniature personnalisée). Quota vidIQ : 2 envois YouTube restants aujourd'hui (remise à zéro 6/12 9 h, heure du Maroc).
+- 5/12 11 h 02 — Trois Rois publié (Facebook Reel + YouTube Short public, miniature personnalisée). Quota vidIQ : 1 envoi YouTube restant aujourd'hui (remise à zéro 6/12 9 h, heure du Maroc).
