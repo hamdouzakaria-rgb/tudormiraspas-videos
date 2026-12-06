@@ -28,3 +28,4 @@ Heures = heure du Maroc (Africa/Casablanca). Vidéos lues sur la branche `stock`
 - 5/12 16 h 05 — Zone 51 publié (Facebook Reel + YouTube Short public, miniature personnalisée). Quota vidIQ : 0 envoi YouTube restant aujourd'hui (remise à zéro 6/12 9 h, heure du Maroc).
 - 6/12 8 h 02 — Cu Chi publié (Facebook Reel + YouTube Short public, miniature personnalisée). Quota vidIQ : 2 envois YouTube restants aujourd'hui (remise à zéro 7/12 9 h, heure du Maroc).
 - 6/12 12 h 03 — Pacifique publié (Facebook Reel + YouTube Short public, miniature demandée). Quota vidIQ : 0 envoi YouTube restant aujourd'hui (remise à zéro 7/12 9 h, heure du Maroc).
+- 6/12 18 h 08 — Volkswagen publié (Facebook Reel + YouTube Short public, miniature personnalisée posée). Quota vidIQ : 0 envoi YouTube restant aujourd'hui (remise à zéro 7/12 9 h, heure du Maroc).
