@@ -1,0 +1,41 @@
+FICHE — pegasus — « Pegasus : le logiciel espion qui pirate ton téléphone sans un clic »
+Finale du 7/12/2026 : 72,9 s, voix ElevenLabs Lucie fournie par l'utilisateur (Pegasus.mp3, 0 crédit dépensé par Claude), musique maison. Créneau réservé : jeu. 10/12/2026 à 18 h (heure du Maroc). JAMAIS TikTok par Claude.
+
+--- FACEBOOK (texte) ---
+📱 Ton téléphone peut être piraté… sans que tu touches à rien. Son nom : Pegasus.
+Un logiciel espion vendu à des États, une attaque « zéro clic », et 50 000 numéros sur une liste révélée en 2021 par 17 médias. NSO Group dément.
+👉 Abonne-toi pour d'autres histoires vraies.
+Photos : Andreas Haslinger · Matthieu Beaumont · dominik hofbauer · Waldemar Brandt · AltumCode · David Monje · Wesley Tingey · Gabriel Jimenez / Unsplash (licence Unsplash)
+#Pegasus #NSOGroup #ProjetPegasus #Cybersecurite #Espionnage #ZeroClic #Histoire #HistoireVraie #Documentaire #CultureGenerale #LeSaviezVous #Reels #TuDormirasPas
+
+--- YOUTUBE ---
+Titre : 📱 Ton téléphone espionné sans un clic : Pegasus #shorts
+Description :
+Pegasus, le logiciel espion de l'entreprise israélienne NSO Group, peut infecter un téléphone sans le moindre clic.
+En 2021, 17 médias révèlent une liste de 50 000 numéros de cibles potentielles. Être sur la liste ne prouve pas une infection ; NSO dément.
+🔔 Abonne-toi pour d'autres histoires vraies.
+
+Sources : Amnesty International (Projet Pegasus, rapport méthodologique 2021), Forbidden Stories, Next.ink, Citizen Lab / TechCrunch, SecurityWeek, département du Commerce des États-Unis.
+Photos : Andreas Haslinger · Matthieu Beaumont · dominik hofbauer · Waldemar Brandt · AltumCode · David Monje · Wesley Tingey · Gabriel Jimenez / Unsplash (licence Unsplash)
+Cartes, schémas, console et fiches : reconstitutions schématiques. La carte des numéros est schématique (pas l'emplacement réel des cibles).
+
+#Pegasus #NSOGroup #ProjetPegasus #Cybersecurite #Espionnage #Histoire #HistoireVraie #Documentaire #CultureGenerale #LeSaviezVous #TrueStory #TuDormirasPas #Shorts
+Tags : pegasus, logiciel espion pegasus, nso group, projet pegasus, zero clic, piratage telephone, espionnage, cybersecurite, amnesty international, whatsapp, forbidden stories, surveillance, histoire, histoire vraie, histoire incroyable, faits historiques, documentaire, documentaire court, culture generale, le saviez-vous, faits incroyables, enquete, geopolitique, tu dormiras pas, histoire en 1 minute, shorts francais, video courte
+
+--- TIKTOK (pour la sœur, non publié par Claude) ---
+Ton téléphone piraté sans un seul clic 📱 Pegasus
+#histoire #histoirevraie #pegasus #espionnage #cybersecurite #culturegenerale #lesaviezvous #pourtoi #fyp
+
+--- SCRIPT (voix) ---
+Pegasus. Ton téléphone peut être piraté… sans que tu touches à rien.
+Pegasus est un logiciel espion, conçu par l'entreprise israélienne NSO Group.
+Ses clients ? Des États. NSO dit qu'il sert à traquer criminels et terroristes.
+Son arme : l'attaque zéro clic. Un message invisible arrive. Rien à ouvrir. Et le téléphone est infecté.
+Messages, mails, photos, appels, micro, caméra : tout devient accessible.
+Mais attendez. Juillet 2021 : des journalistes révèlent cinquante mille numéros, sélectionnés comme cibles potentielles.
+Dix-sept médias enquêtent ensemble : c'est le Projet Pegasus.
+Sur la liste : des journalistes, des militants… et même des chefs d'État.
+Attention : être sur la liste ne prouve pas une infection. Mais sur soixante-sept téléphones analysés par Amnesty, trente-sept portent des traces de Pegasus. NSO dément.
+Le pire ? En 2019, une faille de WhatsApp avait déjà visé environ mille quatre cents utilisateurs.
+Novembre 2021 : Washington place NSO sur liste noire. En 2025, la justice américaine lui interdit de cibler WhatsApp.
+Arme contre le terrorisme, ou outil de surveillance ? Dis-le en commentaire.
