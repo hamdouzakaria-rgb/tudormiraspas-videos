@@ -5,3 +5,4 @@ volkswagen | Volkswagen - la voiture jamais livrée | publié 6/12/2026 18 h 08 
 france1940 | Six semaines - la France en 1940 | publié 7/12/2026 9 h 02 (heure du Maroc, 08:02 UTC) | YouTube https://www.youtube.com/watch?v=B_B8XuHZqXQ | Facebook 111423264646859_1189968903555310
 mercedes | Mercedes - le prénom d'une petite fille | publié 7/12/2026 12 h 04 (heure du Maroc, 12:04 UTC) | YouTube https://www.youtube.com/watch?v=ncJ-qEr_dKY | Facebook 111423264646859_1190164246869109
 afriquenord | Afrique du Nord - colonisation et résistances | publié 7/12/2026 18 h 08 (heure du Maroc, 18:08 UTC) | YouTube https://www.youtube.com/watch?v=9EGb78uE7-8 | Facebook 111423264646859_1190493570169510
+hugoboss | Hugo Boss et les uniformes | publié 8/12/2026 8 h 02 (heure du Maroc, 08:02 UTC) | YouTube https://www.youtube.com/watch?v=4N1Xngn8GcU | Facebook ÉCHEC (create_reel : erreur 429 « Unable to fetch media from URL », rate limit sur raw.githubusercontent, 2 tentatives)
