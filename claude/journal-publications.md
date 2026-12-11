@@ -50,3 +50,4 @@ Heures = heure du Maroc (Africa/Casablanca). Vidéos lues sur la branche `stock`
 - 11/12/2026 12 h 05 (heure du Maroc, UTC) — Ben Laden publié (Facebook Reel post 111423264646859_1194572766428257 + YouTube Short public https://www.youtube.com/watch?v=8Pv6qHw3Sh8, miniature personnalisée envoyée avec le brouillon vidIQ, stock fd194fd). Quota vidIQ : 0 envoi YouTube restant aujourd'hui (remise à zéro 12/12 8 h UTC).
 
 - 11/12 13 h 20 — MiG-25 Belenko (voix Lucie, miniature V2) programmée sam. 19/12 8 h (trig_01K6TU3nz9rxZyvYr49JV3F9), dossier mig25-belenko/ sur stock (commit 013a5a0).
+- 11/12/2026 — Ruja Ignatova programmée sam. 19/12 à 8 h (Maroc) : tâche trig_01B69PLhcD1QjndJxvmAPFy5, stock 0172071 (facebook 1080p + youtube 4K + miniature + fiche). Pas encore publiée.
