@@ -71,3 +71,4 @@ mafiaboy | Mafiaboy : l'ado de 15 ans qui a bloqué Yahoo, eBay et CNN | publié
 john-darwin-canoe | Le mort qui revient au commissariat | publié 22/12/2026 18:08 UTC | YouTube https://www.youtube.com/watch?v=LtorglbEUwg | Facebook 111423264646859_1206609218557945
 fort-stevens | Le sous-marin japonais qui bombarde l'Oregon | validé 22/12/2026, programmé mar. 29/12 8 h | fichiers dans fort-stevens/ (commit 2ccef47) — à archiver sur le PC
 wojtek | Wojtek, l'ours soldat | validé 22/12/2026 (voix Lucie), créneau réservé mar. 29/12 18 h | fichiers dans wojtek/ — à archiver sur le PC
+mary-celeste | Le navire fantôme Mary Celeste | OK final 22/12/2026, programmée lun. 28/12/2026 12 h (Maroc) | fichiers dans mary-celeste/ (facebook.mp4, youtube.mp4, miniature.jpg, fiche.txt, voix-lucie.mp3)
