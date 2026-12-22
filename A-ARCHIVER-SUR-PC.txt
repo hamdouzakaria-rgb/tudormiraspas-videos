@@ -69,3 +69,4 @@ frederic-bourdin | L'imposteur qui devient un adolescent disparu | publié 21/12
 hiroo-onoda | Le soldat qui attend son ordre pendant 29 ans | publié 22/12/2026 08:03 UTC | YouTube https://www.youtube.com/watch?v=mWgc2JJbAi0 | Facebook 111423264646859_1206131428605724
 mafiaboy | Mafiaboy : l'ado de 15 ans qui a bloqué Yahoo, eBay et CNN | publié 22/12/2026 12:04 UTC | YouTube https://www.youtube.com/watch?v=UGwykfOhCbM | Facebook 111423264646859_1206304395255094
 john-darwin-canoe | Le mort qui revient au commissariat | publié 22/12/2026 18:08 UTC | YouTube https://www.youtube.com/watch?v=LtorglbEUwg | Facebook 111423264646859_1206609218557945
+fort-stevens | Le sous-marin japonais qui bombarde l'Oregon | validé 22/12/2026, programmé mar. 29/12 8 h | fichiers dans fort-stevens/ (commit 2ccef47) — à archiver sur le PC
