@@ -74,3 +74,5 @@ wojtek | Wojtek, l'ours soldat | validé 22/12/2026 (voix Lucie), créneau rése
 mary-celeste | Le navire fantôme Mary Celeste | OK final 22/12/2026, programmée lun. 28/12/2026 12 h (Maroc) | fichiers dans mary-celeste/ (facebook.mp4, youtube.mp4, miniature.jpg, fiche.txt, voix-lucie.mp3)
 bertha-benz | Le voyage secret de Bertha Benz | validé 22/12/2026 (voix Lucie, musique vidIQ), programmé mar. 29/12 12 h | fichiers dans bertha-benz/ — à archiver sur le PC
 argo-teheran | Les faux cinéastes qui s'échappent de Téhéran | publié 23/12/2026 08:03 UTC (8 h Maroc) | YouTube https://www.youtube.com/watch?v=Ph1JHUnwSr8 | Facebook 111423264646859_1207172711834929
+
+che-guevara | Che Guevara : héros ou mythe ? | publié 23/12/2026 12:05 UTC | YouTube https://www.youtube.com/watch?v=nYesWQGjNJo | Facebook 111423264646859_1207363241815876
