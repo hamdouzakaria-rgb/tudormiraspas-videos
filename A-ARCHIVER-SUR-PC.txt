@@ -76,3 +76,4 @@ bertha-benz | Le voyage secret de Bertha Benz | validé 22/12/2026 (voix Lucie, 
 argo-teheran | Les faux cinéastes qui s'échappent de Téhéran | publié 23/12/2026 08:03 UTC (8 h Maroc) | YouTube https://www.youtube.com/watch?v=Ph1JHUnwSr8 | Facebook 111423264646859_1207172711834929
 che-guevara | Che Guevara : héros ou mythe ? | publié 23/12/2026 12:05 UTC | YouTube https://www.youtube.com/watch?v=nYesWQGjNJo | Facebook 111423264646859_1207363241815876
 elon-musk | Elon Musk : 3 fusées ratées… puis 1 000 milliards | publié 23/12/2026 18:07 UTC | YouTube https://www.youtube.com/watch?v=tTUDS0G2qDo | Facebook 111423264646859_1207681205117413
+irak-adm | La guerre d'Irak : les armes de destruction massive introuvables | publié 24/12/2026 08:01 UTC | YouTube ÉCHEC (limite YouTube rateLimitExceeded, 6 essais automatiques de vidIQ entre 08:02 et 08:31 UTC) | Facebook 111423264646859_1208222121729988
