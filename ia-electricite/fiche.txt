@@ -1,0 +1,50 @@
+FICHE — ia-electricite — « L'IA va rallumer un réacteur nucléaire »
+Finale du 27/12/2026 : 74,1 s, voix ElevenLabs Lucie (LFtQZWdaqmvamcTNGpwl, 664 crédits, 1 génération), photos Unsplash + animation dessinée en code, musique originale « Courant continu » (composée pour la vidéo), YouTube en 4K 2160x3840 60 im/s. Publication prévue : lun. 4/01/2027 à 8 h (heure du Maroc). JAMAIS TikTok par Claude.
+
+--- FACEBOOK (texte) ---
+⚡ Saviez-vous que l'IA va faire redémarrer un réacteur nucléaire à l'arrêt ?
+Une question à une IA consomme peu. Alors pourquoi faut-il autant d'électricité ? La réponse tient en un mot : le nombre.
+👉 Et toi : combien de questions poses-tu à une IA chaque jour ? Dis-le en commentaire, et abonne-toi pour d'autres histoires vraies.
+À savoir : le redémarrage est visé en 2027, sous réserve d'autorisation. Il concerne l'unité 1 de Three Mile Island, pas l'unité 2, celle de l'accident de 1979.
+Photos : Patrick Federi, NOOR HOSSAIN, Lukáš Lehotský, Kevin Ache, Eric Stoynov, NASA, Clayton Malquist, Declan Sun, Krzysztof Kowalik, Arno Senoner, Koen Sweers, Federico Beccari, Brecht Corbeel, Winston Chen, Rook of Arts, American Public Power Association, Andry Sagatelov, Mike Hindle, Matthieu Beaumont, Hansjörg Keller / Unsplash. Images d'illustration. Animation et musique originales.
+#IA #IntelligenceArtificielle #Électricité #Énergie #Nucléaire #ThreeMileIsland #Microsoft #DataCenter #Technologie #Irlande #Documentaire #CultureGenerale #LeSaviezVous #Reels #TuDormirasPas
+
+--- YOUTUBE ---
+Titre : ⚡ L'IA va faire redémarrer un réacteur nucléaire #shorts
+Description :
+À Three Mile Island, aux États-Unis, un réacteur à l'arrêt doit redémarrer. Microsoft s'est engagé à acheter son électricité pendant vingt ans. Pourquoi l'IA a-t-elle besoin d'autant d'énergie ?
+🔔 Abonne-toi pour d'autres histoires vraies.
+
+À savoir :
+• Le redémarrage est visé en 2027, sous réserve de l'accord de l'autorité de sûreté nucléaire américaine (NRC). Il concerne l'unité 1, arrêtée en 2019. L'accident de 1979 s'est produit dans l'unité 2, un autre réacteur.
+• Centres de données : environ 1,5 % de l'électricité mondiale en 2024 (tous usages, pas seulement l'IA). Le doublement d'ici 2030 est une projection de l'AIE.
+• Énergie par question : 0,24 Wh (Google) et 0,34 Wh (OpenAI). Ce sont les chiffres des entreprises, sans vérification indépendante. Ils ne comptent pas l'entraînement des modèles.
+• Irlande : 23 % de l'électricité du pays en 2025.
+
+Sources : Agence internationale de l'énergie (Energy and AI ; Key questions on energy and AI), Central Statistics Office (Irlande), MIT Technology Review, Data Center Dynamics, Rystad Energy, The National, American Nuclear Society.
+Photos : Patrick Federi, NOOR HOSSAIN, Lukáš Lehotský, Kevin Ache, Eric Stoynov, NASA, Clayton Malquist, Declan Sun, Krzysztof Kowalik, Arno Senoner, Koen Sweers, Federico Beccari, Brecht Corbeel, Winston Chen, Rook of Arts, American Public Power Association, Andry Sagatelov, Mike Hindle, Matthieu Beaumont, Hansjörg Keller / Unsplash. Images d'illustration : le site de Three Mile Island n'est pas montré. Animation et musique originales.
+
+#IA #IntelligenceArtificielle #Électricité #Énergie #Nucléaire #ThreeMileIsland #Microsoft #DataCenter #Technologie #Documentaire #CultureGenerale #LeSaviezVous #TuDormirasPas #Shorts
+Tags : intelligence artificielle, ia, électricité, nucléaire, three mile island, microsoft, centre de données, data center, énergie, chatgpt, consommation électrique, réacteur nucléaire, centrale nucléaire, irlande, eau, refroidissement, openai, google, technologie, climat, documentaire, documentaire court, culture générale, le saviez-vous, histoire vraie, explication, tu dormiras pas, shorts français
+
+--- TIKTOK (pour la sœur, non publié par Claude) ---
+L'IA va faire redémarrer un réacteur nucléaire ⚡
+#ia #electricite #nucleaire #technologie #culturegenerale #lesaviezvous #pourtoi #fyp
+
+--- SCRIPT (voix) ---
+Saviez-vous que l'IA va faire redémarrer un réacteur nucléaire à l'arrêt ?
+Il se trouve aux États-Unis, à Three Mile Island.
+Microsoft s'est engagé à acheter son électricité pendant vingt ans.
+Redémarrage visé en 2027, si l'autorité de sûreté donne son accord.
+Pourquoi ? Parce que l'IA tourne dans des centres de données : des hangars remplis d'ordinateurs, allumés jour et nuit.
+Ils consomment environ un et demi pour cent de l'électricité mondiale.
+Selon l'Agence internationale de l'énergie, cette part pourrait doubler d'ici 2030.
+Pourtant, une simple question à une IA consomme peu : à peu près autant qu'une recherche sur Internet, selon Google et OpenAI.
+C'est le nombre de questions qui pèse. Et la vidéo, bien plus gourmande.
+Il faut aussi refroidir les machines. Souvent avec de l'eau : des centaines de milliards de litres par an.
+En Irlande, ces centres utilisent près d'un quart de l'électricité du pays.
+Alors, les solutions ? Des puces plus économes. Des circuits d'eau fermés. Des batteries.
+Du solaire, du gaz, du nucléaire.
+Chaque question coûte de moins en moins d'énergie. Mais il y en a toujours plus.
+Et toi : combien de questions poses-tu à une IA chaque jour ?
+Dis-le-nous en commentaire. Abonnez-vous pour plus d'histoires vraies.
