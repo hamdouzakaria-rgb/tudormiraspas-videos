@@ -1,0 +1,64 @@
+FICHE — cles-internet — « 14 personnes gardent les clés d'Internet »
+Finale du 28/12/2026 : 74,95 s, voix ElevenLabs Lucie narration (LFtQZWdaqmvamcTNGpwl, 637 crédits, 1 génération), musique originale « Quatorze clés » (composée en code), 6 images fournies par Zak animées en profondeur + 8 scènes 3D, YouTube en 2160x3840 60 im/s (images d'origine 941x1672 agrandies). Publication prévue : jeu. 7/01/2027 à 8 h (heure du Maroc). JAMAIS TikTok par Claude.
+
+--- FACEBOOK (texte) ---
+🔑 Internet a une clé maîtresse… et aucun humain ne peut l'utiliser seul !
+Elle dort dans un boîtier qui efface tout si on le force, derrière une cage et des coffres-forts. Quatorze volontaires du monde entier gardent chacun une clé en métal, et quatre fois par an, la cérémonie est diffusée en direct.
+Non, ils ne peuvent pas éteindre Internet : leur clé sert à prouver que son annuaire n'a pas été falsifié.
+👉 Et toi, tu accepterais de garder une de ces clés ? Dis-le en commentaire, et abonne-toi pour d'autres histoires vraies.
+Images : illustrations cinématiques et scènes 3D, pas des vues des vrais sites.
+#Histoire #HistoireVraie #Internet #DNS #Cybersecurite #Technologie #ICANN #Securite #Mystere #Insolite #CultureGenerale #LeSaviezVous #FaitsIncroyables #Reels #TuDormirasPas
+
+--- YOUTUBE ---
+Titre : 🔑 14 personnes gardent les clés d'Internet #shorts
+Description :
+Internet a une clé maîtresse, et aucun humain ne peut l'utiliser seul. Elle dort dans un boîtier qui efface tout si on le force.
+Quatorze volontaires gardent chacun une clé en métal, et il en faut au moins trois pour réveiller la machine. Mais non, ils ne peuvent pas éteindre Internet.
+🔔 Abonne-toi pour d'autres histoires vraies.
+
+Sources : ICANN, IANA (cérémonies de la clé racine DNSSEC), APNIC, Schneier on Security.
+Images : illustrations cinématiques et scènes 3D, pas des vues des vrais sites.
+
+#Histoire #HistoireVraie #Internet #DNS #Cybersecurite #Technologie #ICANN #Securite #Mystere #Documentaire #CultureGenerale #LeSaviezVous #FaitsIncroyables #TuDormirasPas #Shorts
+Tags : cles d'internet, cle racine, dns, dnssec, icann, iana, ceremonie des cles, gardiens d'internet, internet, cybersecurite, securite informatique, coffre-fort, pirate informatique, faux site, technologie, histoire d'internet, histoire, histoire vraie, histoire incroyable, documentaire court, culture generale, le saviez-vous, faits incroyables, mystere, tu dormiras pas, shorts francais
+
+--- TIKTOK (pour la sœur, non publié par Claude) ---
+14 personnes gardent les clés d'Internet 🔑
+#histoire #histoirevraie #internet #cybersecurite #technologie #insolite #lesaviezvous #culturegenerale #pourtoi #fyp
+
+--- SCRIPT (voix) ---
+Saviez-vous qu'Internet a une clé maîtresse, qu'aucun humain ne peut utiliser seul ?
+Quand vous tapez le nom d'un site, un annuaire mondial trouve son adresse.
+C'est le DNS.
+Le danger : qu'un pirate falsifie la réponse, et vous envoie sur un faux site.
+Alors, depuis 2010, l'annuaire est signé.
+Et tout en haut, une seule clé : la clé racine.
+Elle dort dans un boîtier qui efface tout si on le force.
+Deux sites, aux États-Unis : Californie et Virginie.
+Pour l'approcher : badge, code, scanner biométrique.
+Puis une cage. Puis deux coffres-forts.
+Quatre fois par an, une cérémonie y est filmée et diffusée en direct.
+Dans la salle, des volontaires du monde entier.
+Quatorze d'entre eux gardent une simple clé en métal.
+Elle ouvre un casier. Dedans : une carte à puce.
+Il faut au moins trois cartes pour réveiller la machine.
+Un jour, la cérémonie a même été reportée : la serrure d'un coffre était bloquée.
+Mais attention. Ces gardiens ne peuvent pas éteindre Internet. Ni le rallumer.
+Leur clé sert à une seule chose : prouver que l'annuaire n'a pas été falsifié.
+La clé d'Internet existe bien. Mais personne ne la tient seul.
+Et toi, tu accepterais de garder une de ces clés ?
+Dis-le-nous en commentaire. Abonnez-vous pour plus d'histoires vraies.
+
+--- SOURCES ---
+https://blog.apnic.net/2021/10/12/dns-security-and-key-ceremonies/
+https://blog.apnic.net/2025/07/08/signing-the-root-in-public-the-foundations-of-trust/
+https://blog.lacnic.net/en//a-theatrical-plot-and-a-secret-key
+https://www.iana.org/dnssec/ceremonies
+https://www.iana.org/dnssec/tcrs
+https://www.iana.org/help/key-ceremony-roles
+https://www.icann.org/en/announcements/details/major-milestone-for-the-internet-and-icann--the-ksk-key-signing-ceremony-is-now-complete-16-6-2010-en
+https://www.icann.org/fr/blogs/details/inside-the-room-our-upcoming-ksk-ceremony-28-04-2026-fr
+https://www.icann.org/fr/blogs/details/the-key-to-the-internet-and-key-ceremonies-an-explainer-11-07-2023-fr
+https://www.icann.org/fr/blogs/details/the-problem-with-the-seven-keys-13-2-2017-fr
+https://www.rawstory.com/2014/03/meet-the-seven-people-who-hold-the-keys-to-worldwide-internet-security/
+https://www.schneier.com/blog/archives/2020/02/dnssec_keysigni.html
