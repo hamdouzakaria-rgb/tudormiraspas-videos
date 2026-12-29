@@ -1,0 +1,60 @@
+FICHE — pays-sans-armee — « Les pays qui n'ont pas d'armée »
+Finale du 29/12/2026 : 74,9 s, voix ElevenLabs Lucie (LFtQZWdaqmvamcTNGpwl, 656 crédits, 1 génération), 6 images fournies par l'utilisateur + photos Unsplash + animation en code, musique originale « Le marimba et la masse » (composée pour la vidéo), YouTube en 2160x3840 60 im/s. Publication prévue : ven. 15/01/2027 à 18 h (heure du Maroc). JAMAIS TikTok par Claude.
+
+--- FACEBOOK (texte) ---
+🔨 Au Costa Rica, un président a frappé sa propre caserne à coups de masse. Son message : l'armée, c'est fini.
+Depuis, le pays vit sans armée permanente, et il n'est pas seul : une vingtaine de pays sont dans ce cas. Alors, qui les défend ?
+👉 Et toi : un pays sans armée, c'est sage ou c'est risqué ? Dis-le en commentaire, et abonne-toi pour d'autres histoires vraies.
+Images d'illustration (IA) et photos Unsplash, animation et musique originales.
+#CostaRica #Armee #Paix #Islande #Panama #Andorre #Liechtenstein #Geopolitique #Histoire #HistoireVraie #CultureGenerale #LeSaviezVous #Reels #TuDormirasPas
+
+--- YOUTUBE ---
+Titre : 🔨 Ce pays a supprimé son armée à coups de masse #shorts
+Description :
+Au Costa Rica, un président a frappé sa propre caserne à coups de masse. Son message : l'armée, c'est fini.
+Une vingtaine de pays vivent sans armée. Alors, qui les défend ?
+🔔 Abonne-toi pour d'autres histoires vraies.
+
+À savoir : le coup de masse du 1er décembre 1948 est un geste symbolique, et la caserne est devenue le Musée national. « Sans armée » veut dire sans armée permanente : le Costa Rica et le Panama gardent des forces de police. Le nombre de pays (environ 21) et le bilan de la guerre civile (environ 2 000 morts) varient selon les sources.
+Sources : The Tico Times, ReVista (Harvard), Americas Quarterly, CNN en Español, Forces News, Noovo, Wikipédia (États sans forces armées, article 12 de la Constitution du Costa Rica).
+Images d'illustration (IA), animation et musique originales. Photos Unsplash : Miguel Vargas, Cosmic Timetraveler, 2y.kang, Vadim Velichko, Rikin Katyal, Sergi Silvestre Rioné, Anoof Ahmed, Henrique Ferreira, Madeline Hogan, Rasmus Andersen, Phil Hearing, 卡晨, Gustavo Zambelli, Szabolcs Antal, Roan Lavery, Jakob Rosen, Mạnh Ngô.
+
+#CostaRica #Armee #Paix #Islande #OTAN #Panama #Andorre #Liechtenstein #Geopolitique #Histoire #HistoireVraie #CultureGenerale #LeSaviezVous #TuDormirasPas #Shorts
+Tags : costa rica, pays sans armée, abolition armée, josé figueres, caserne bellavista, san josé, histoire du costa rica, 1948, islande, otan, panama, andorre, liechtenstein, pacifique, armée, géopolitique, défense, histoire, histoire vraie, histoire incroyable, faits historiques, documentaire court, culture générale, le saviez-vous, histoire du monde, tu dormiras pas, shorts français
+
+--- TIKTOK (pour la sœur, non publié par Claude) ---
+Ce président a frappé sa propre caserne à coups de masse 🔨
+#costarica #armee #histoire #histoirevraie #geopolitique #culturegenerale #lesaviezvous #pourtoi #fyp
+
+--- SCRIPT (voix) ---
+Saviez-vous qu'au Costa Rica, un président a frappé sa propre caserne à coups de masse ?
+C'était en 1948.
+Le pays sort d'une guerre civile : six semaines de combats, environ deux mille morts selon les estimations.
+Le vainqueur s'appelle José Figueres.
+Devant la foule, il lève une masse et frappe le mur.
+Son message : l'armée, c'est fini.
+L'année suivante, c'est écrit dans la Constitution.
+L'argent ira aux écoles et aux hôpitaux.
+Pour ses partisans, un choix de paix.
+Pour des historiens, aussi un moyen d'éviter les coups d'État.
+Le Costa Rica n'est pas seul.
+Une vingtaine de pays vivent sans armée.
+L'Islande, pourtant membre de l'OTAN.
+Le Panama.
+Andorre.
+Des îles du Pacifique.
+Le Liechtenstein, qui a renvoyé ses soldats dès 1868, par économie.
+Alors, qui les défend ?
+Des policiers.
+Des garde-côtes.
+Et des accords avec d'autres pays : États-Unis, Australie, France, Espagne.
+Sept ans plus tard, des rebelles passent la frontière du Costa Rica.
+Il appelle les autres pays d'Amérique à l'aide.
+En deux semaines, c'est terminé.
+Et les clés de la caserne ?
+Ce jour-là, elles ont été remises au ministre de l'Éducation.
+Et toi : un pays sans armée, c'est sage ou c'est risqué ?
+Dis-le-nous en commentaire. Abonnez-vous pour plus d'histoires vraies.
+
+--- SOURCES ---
+Détail dans data/etats/pays-sans-armee.json (dépôt moteur).
