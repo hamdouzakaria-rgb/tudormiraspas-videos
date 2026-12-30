@@ -1,0 +1,70 @@
+FICHE — asml — « Le monde entier dépend de cette machine »
+Finale du 30/12/2026 : 74,3 s, voix ElevenLabs Lucie narration (658 crédits), musique maison « Lumière invisible », sans bruitage, filigrane invisible + signature « by ZH ». Publication prévue : mar. 12/01/2027 à 12 h (heure du Maroc). JAMAIS TikTok par Claude.
+
+--- FACEBOOK (texte) ---
+🔬 Une seule entreprise au monde sait fabriquer cette machine. Sans elle, aucune puce de dernière génération.
+Des gouttes d'étain fondu, un laser, une lumière invisible… et trois Boeing 747 pour la livrer.
+👉 Et toi, tu avais déjà entendu le nom ASML ? Dis-le en commentaire, et abonne-toi pour d'autres histoires vraies.
+Photos : Thomas Bormans · Maxence Pira · NASA · Laura Ockel · Mees Ras · Hat Trick · Aaron Greenwood / Unsplash (licence Unsplash). Machine, avion et prototype : images d'illustration (IA et 3D).
+#ASML #Puces #SemiConducteurs #Technologie #Science #PaysBas #Chine #Machine #Ingenierie #CommentMarcheLeMonde #CultureGenerale #LeSaviezVous #Reels #TuDormirasPas
+
+--- YOUTUBE ---
+Titre : 🔬 Le monde entier dépend de cette machine #shorts
+Description :
+Une seule entreprise au monde sait fabriquer cette machine : ASML, née aux Pays-Bas en 1984.
+Elle grave les puces les plus avancées avec une lumière invisible, créée en frappant des gouttes d'étain fondu 50 000 fois par seconde.
+🔔 Abonne-toi pour d'autres histoires vraies.
+
+Sources : ASML, Zeiss, Reuters, Asia Times, Futura, Wikipédia (ASML Holding).
+Photos : Thomas Bormans · Maxence Pira · NASA · Laura Ockel · Mees Ras · Hat Trick · Aaron Greenwood / Unsplash (licence Unsplash)
+Machine, gouttes, avion et prototype chinois : images d'illustration créées par IA et en 3D.
+
+#ASML #Puces #SemiConducteurs #Technologie #Science #PaysBas #Chine #Ingenierie #Laser #CommentMarcheLeMonde #CultureGenerale #LeSaviezVous #TuDormirasPas #Shorts
+Tags : asml, machine euv, lithographie euv, extreme ultraviolet, puce electronique, semi-conducteurs, comment sont faites les puces, tsmc, nvidia, zeiss, etain fondu, laser, plasma, pays-bas, chine, guerre des puces, technologie, science, ingenierie, machine la plus complexe, boeing 747, comment ca marche, culture generale, le saviez-vous, documentaire court, tu dormiras pas, shorts francais
+
+--- TIKTOK (pour la sœur, non publié par Claude) ---
+Une seule entreprise au monde sait fabriquer cette machine 🔬
+#asml #puces #technologie #science #culturegenerale #lesaviezvous #pourtoi #fyp
+
+--- SCRIPT (voix) ---
+Saviez-vous qu'une seule entreprise au monde sait fabriquer cette machine ?
+Et sans elle, aucune puce de dernière génération.
+Elle s'appelle ASML.
+Elle est née aux Pays-Bas en 1984.
+Sa machine grave les puces avec une lumière invisible.
+Pour la créer, elle lâche des gouttes d'étain fondu.
+Un laser les frappe, cinquante mille fois par seconde.
+Chaque goutte devient un plasma plus chaud que la surface du Soleil.
+Mais attendez.
+Cette lumière ne traverse ni l'air ni le verre.
+Alors tout se passe dans le vide, avec des miroirs allemands.
+Si l'un d'eux avait la taille de l'Allemagne, sa plus grosse bosse ferait un dixième de millimètre.
+Résultat : une machine grande comme un bus, de plus de cent cinquante tonnes.
+Prix : plus de deux cents millions de dollars.
+Pour la livrer, il faut trois Boeing 747.
+Depuis 2019, les Pays-Bas n'autorisent pas sa vente à la Chine.
+La Haye parle de sécurité nationale.
+Pékin dénonce un abus des contrôles à l'exportation.
+Selon Reuters, la Chine a construit son propre prototype.
+Mais il n'a pas encore produit de puce.
+Pour l'instant, une seule entreprise sait fabriquer cette machine.
+Et toi, tu avais déjà entendu le nom ASML ?
+Dis-le-nous en commentaire.
+Abonnez-vous pour plus d'histoires vraies.
+
+--- SOURCES ---
+https://en.wikipedia.org/wiki/ASML_Holding
+https://finance.yahoo.com/news/explainer-250-million-asml-printer-050227041.html
+https://www.futura-sciences.com/tech/actualites/processeur-cette-entreprise-europeenne-ni-iphone-ni-ia-tant-autres-nexisteraient-vraiment-histoire-pari-fou-130965/
+https://www.asml.com/en/company/about-asml/history
+https://www.asml.com/en/discover/hot-machines
+https://www.zeiss.com/semiconductor-manufacturing-technology/smt-magazine/so-does-euv-lithography-work.html
+https://asiatimes.com/2021/09/the-150mn-machine-that-is-changing-the-world/
+https://www.aljazeera.com/amp/economy/2020/1/6/us-tried-to-block-dutch-firms-chip-machine-sale-to-china-report
+https://www.tomshardware.com/tech-industry/china-vexed-at-expansion-of-asml-chip-tool-export-controls-reveals-ministry-statement
+https://next.ink/270335/asml-en-chine-les-pays-bas-haussent-le-ton-face-a-washington/
+https://www.implicator.ai/chinas-euv-machine-exists-what-it-can-actually-do-remains-an-open-question/
+https://www.dutchnews.nl/2026/12/jetten-slams-us-chip-bill-as-congress-backs-asml-curbs/
+https://www.byteseu.com/2611263/
+https://nltimes.nl/2026/12/09/asml-warns-us-chip-export-restrictions-unintended-consequences
+https://www.world-today-news.com/trump-signs-match-act-targeting-chip-exports-china/
