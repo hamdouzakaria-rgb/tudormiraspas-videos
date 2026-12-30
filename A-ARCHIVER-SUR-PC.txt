@@ -101,3 +101,4 @@ fort-stevens | Le sous-marin japonais qui bombarde l'Oregon | publié 29/12/2026
 bertha-benz | Le voyage secret de Bertha Benz | publié 29/12/2026 12:01 UTC | YouTube https://www.youtube.com/watch?v=CkFAYTXhcVc | Facebook 111423264646859_1213577137861153
 wojtek | Wojtek, l'ours soldat | publié 29/12/2026 18:01 UTC | YouTube https://www.youtube.com/watch?v=zs6n79hviGs | Facebook 111423264646859_1213888407830026
 mary-celeste | Le navire fantôme Mary Celeste | publié 30/12/2026 08:02 UTC | YouTube https://www.youtube.com/watch?v=ey6NgRYj000 | Facebook publié (n° de post non récupéré : réponse Windsor hors délai, succès confirmé par l'historique Windsor)
+bombardier-bonbons | Le bombardier de bonbons | publié 30/12/2026 12:02 UTC | YouTube https://www.youtube.com/watch?v=GYxT3SRXj-E | Facebook 111423264646859_1214598344425699 | fichiers : commit 7e73ddeb939e01a7e123f09590cc06d383c41b3c (branche claude/project-thread-q8ndtg)
